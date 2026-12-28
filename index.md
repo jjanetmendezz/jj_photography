@@ -10,7 +10,7 @@ order: 1
 		<img src="{{ "/assets/img/logo.svg" | relative_url }}">
 		<h3 class="section-heading">photography</h3>
 		<p class="section-description">
-			Discovering the world with my vision.
+			Human connection through photography.
 		</p>
 		<div id="navbar-wrapper">
 			<div id="navbar">
