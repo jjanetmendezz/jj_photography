@@ -3,9 +3,9 @@ title: music
 layout: default
 description: trying to document emotion through photography. 
 body: >
-  This set is straight from music city, nashville tn. My first ever photo pass on film. Nashville is filled with aspiring musicians who are truly dedicated to their craft and tunes. Being able to feel that and take photos that try to emulate that feeling is something I'm always trying to achieve...plus live music.     
+  when i first started telling people i went to school in nashville, my first thought was automatically preparing to explain myself because it was simply a place i went to school. but after living in nashvegas for 3 years, ive come to love it as my second home.       
     
-  Passion is something that can't be taught. And there wasent a single person there trying to fake it. Often times, when we think of an industry, we think of cut throat and competetive, I don't think that could be said for nashville. I'm excited to continue concert photography in the future. 
+  one of my favorite things is, of course…live music! now, coming from LA, where people can be a little bitchy, being greeted with southern hospitality was a culture shock in and of itself. all jokes aside, this project was my first attempt at shooting a concert on film, and let me tell you, the nashville music scene is not one to miss. there’s something so emotional about live music and my hope is that my photography makes you feel like you were there. 
 type: project
 order: 4
 ---
