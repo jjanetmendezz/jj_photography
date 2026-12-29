@@ -1,7 +1,7 @@
 ---
 title: san francisco
 layout: default
-description: awake submarines
+description: visited berk.
 type: travel
 order: 4
 ---
