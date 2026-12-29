@@ -1,7 +1,7 @@
 ---
 title: nashville
 layout: default
-description: Much, (much) better than the one we have in Paris!
+description: my second home!
 type: travel
 order: 4
 ---
