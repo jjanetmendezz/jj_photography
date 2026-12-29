@@ -1,7 +1,7 @@
 ---
 title: buenos aires
 layout: default
-description: Kochi was hot and humid.
+description: buenos aires was friendly.
 type: travel
 order: 4
 ---
