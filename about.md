@@ -1,7 +1,7 @@
 ---
 title: about
 layout: rest
-description: my new endeavour
+description: who i am
 type: parent
 order: 2
 ---
@@ -14,10 +14,8 @@ Every person I capture has lived an entirely different life from my own. They ha
 Why JJ?  
 JJ is short for Janet  
 ---  
-Janet (_proper noun_)  
-__/ˈdʒænɪt/__  
-1. meaning a gift of grace; warmth personified  
-2. soft, radiant, unforgettable that effortless Janet energy  
+my friends call me JJ. 
+  
 		</p>
 	</div>
 </div>
