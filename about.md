@@ -14,11 +14,7 @@ every person and/or thing i capture has lived an entirely different life from my
 
 
 
---
-why JJ?  
-JJ is short for janet  
----  
-my friends call me JJ. 
+
   
 		</p>
 	</div>
