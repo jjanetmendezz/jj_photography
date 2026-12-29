@@ -1,7 +1,7 @@
 ---
-title: Kathakali
+title: people
 layout: default
-description: weight of emotions and costume
+description: i love and document.
 type: project
 order: 4
 ---
