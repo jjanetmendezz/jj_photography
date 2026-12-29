@@ -1,5 +1,0 @@
-
-
-img = Image.open("photo.jpg")
-rotated = img.transpose(Image.Transpose.ROTATE_270)  # 90° clockwise
-rotated.save("photo.jpg", quality=95)
