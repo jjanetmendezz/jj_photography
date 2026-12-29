@@ -1,5 +1,5 @@
 ---
-title: Chinatown
+title: nashville
 layout: default
 description: Much, (much) better than the one we have in Paris!
 type: travel
