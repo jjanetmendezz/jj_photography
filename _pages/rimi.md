@@ -1,7 +1,7 @@
 ---
-title: Rimi
+title: strangers
 layout: default
-description: The one with the bold black dress.
+description: i know a little more now.
 type: portrait
 order: 4
 ---
