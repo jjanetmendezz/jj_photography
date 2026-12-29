@@ -1,7 +1,7 @@
 ---
-title: Bastille Day'19
+title: things
 layout: default
-description: viva la france
+description: i find funky
 type: project
 order: 4
 ---
